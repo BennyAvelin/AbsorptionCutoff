@@ -24,7 +24,7 @@ jobs:
       - name: Install blueprint dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y graphviz libgraphviz-dev
+          sudo apt-get install -y graphviz libgraphviz-dev texlive-latex-base
           python -m pip install \
             leanblueprint==0.0.20 \
             plastexdepgraph==0.0.5 \
