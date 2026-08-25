@@ -75,12 +75,14 @@ A few practical notes for working with a development of this size:
   appears in a challenge, expect the corresponding bridge to fail, and update
   **both** files.
 
-- **Keep the blueprint in sync.** A newly proved declaration gets `\lean{...}`
-  and `\leanok` in `blueprint/src/content.tex`; `lake exe checkdecls
-  blueprint/lean_decls` must resolve every `\lean{}` name against the built
-  project. Regenerate and commit `blueprint/lean_decls` with `leanblueprint web`
-  whenever the blueprint changes. Run `lake build Audit` before `checkdecls` so
-  every configured Lake library root is available.
+- **Keep the blueprint in sync.** Add or update a node when a paper-facing
+  theorem, manuscript-level definition, or proof-critical intermediate changes;
+  internal implementation helpers need not be listed. Every selected node gets
+  `\lean{...}` and `\leanok` in `blueprint/src/content.tex`, and `lake exe
+  checkdecls blueprint/lean_decls` must resolve each selected name against the
+  built project. Regenerate and commit `blueprint/lean_decls` with
+  `leanblueprint web` whenever the blueprint changes. Run `lake build Audit`
+  before `checkdecls` so every configured Lake library root is available.
 
 ## Re-running the audit
 

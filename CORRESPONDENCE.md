@@ -6,10 +6,11 @@ this Lean development, together with an explicit ledger of every known place
 where the two differ. The exact source is
 [`manuscript/manuscript.pdf`](manuscript/manuscript.pdf).
 
-The full dependency graph — 956 declaration references (952 distinct Lean
-names), each carrying its `\lean{}` name — lives in the blueprint
-(`blueprint/src/content.tex`); this file records the paper-facing surface and
-the divergences.
+The blueprint (`blueprint/src/content.tex`) is a curated roadmap of 42
+mathematical nodes and 102 selected Lean declarations. It contains all six
+paper-facing aliases and the proof-critical route to each result; internal
+helper lemmas remain in the source and generated API documentation. This file
+records the paper-facing surface and the divergences.
 
 ## Headline results
 

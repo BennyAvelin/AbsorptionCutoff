@@ -69,8 +69,9 @@ jobs:
       - name: Build the audit surface
         run: lake build Audit
 
-      # `blueprint/lean_decls` is committed so this checks the complete public
-      # dependency graph without requiring the Python leanblueprint toolchain.
+      # `blueprint/lean_decls` is committed so this checks every declaration
+      # selected by the curated roadmap without requiring the Python
+      # leanblueprint toolchain.
       - name: Check blueprint declarations
         run: lake exe checkdecls blueprint/lean_decls
 

@@ -1,4 +1,5 @@
 /.lake
+/docbuild/.lake/
 .DS_Store
 
 # Local environment and credential files (keep documented examples trackable)
@@ -24,3 +25,8 @@
 # Companion note build artifacts
 /notes/aux/
 /notes/*.pdf
+*.fls
+*.log
+*.out
+*.aux
+*.fdb_latexmk

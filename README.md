@@ -185,14 +185,25 @@ guarantee than the documented one.
 
 ## Blueprint
 
-The formal dependency graph is maintained as a
+The curated paper roadmap is maintained as a
 [`leanblueprint`](https://github.com/PatrickMassot/leanblueprint) under
-[`blueprint/`](blueprint/): **956 declaration references (952 distinct Lean
-names)**, each carrying its `\lean{}` name and `\leanok` status. The generated
-declaration list is committed, and after building the audit library all names
-resolve against the project via
+[`blueprint/`](blueprint/). Its 42 mathematical nodes select **102 Lean
+declarations**, including all six paper-facing aliases and the proof-critical
+route to each result. It is intentionally not an inventory of internal helper
+lemmas. The generated declaration list is committed, and after building the
+audit library every selected name resolves against the project via
 `lake exe checkdecls blueprint/lean_decls`. The build workflow runs this check
 on every commit.
+
+The [web blueprint](https://bennyavelin.github.io/AbsorptionCutoff/) and
+[generated Lean API documentation](https://bennyavelin.github.io/AbsorptionCutoff/docs/)
+are published together with GitHub Pages after changes to the formalization or
+blueprint.
+
+Build the API documentation locally with
+`cd docbuild && lake build AbsorptionCutoff:docs`; the generated site starts at
+`docbuild/.lake/build/doc/index.html` and should be viewed through a local HTTP
+server.
 
 ## Building
 
@@ -244,7 +255,7 @@ AbsorptionCutoff/
   Meta/AxiomsAudit.lean            #print axioms for those seven
 AbsorptionCutoff.lean                      root module (imports the whole library)
 Audit/                             Mathlib-only comparator challenges/solutions
-blueprint/                         the formal dependency graph
+blueprint/                         the curated paper roadmap and dependency graph
 manuscript/                        fixed source snapshot and its provenance
 notes/                             companion proof notes (see below)
 docker/, scripts/                  the pinned audit environment and runners
